@@ -107,7 +107,10 @@ Simple-Python-Chitzy-Bot/
 Sneha
 
 ## 11. Project Information
-Project: AI-Based Simple Chatbot Using Python  
+Project: AI-Based Simple Chatbot Using Python 
+
 Project Level: Beginner 
+
 Project Duration: 15–25 December 2026
+
 Programming Language: Python
