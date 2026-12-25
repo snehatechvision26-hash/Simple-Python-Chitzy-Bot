@@ -108,6 +108,6 @@ Sneha
 
 ## 11. Project Information
 Project: AI-Based Simple Chatbot Using Python  
-Project Level: Beginner  
-Project Duration: 6–15 December 2026  
+Project Level: Beginner 
+Project Duration: 15–25 December 2026
 Programming Language: Python
